@@ -215,10 +215,6 @@ export const inventario = {
     { v: 'Aquata breather', n: '350 cr' },
   ],
   loot: [
-    { v: 'Pistola blaster ×22', n: '' },
-    { v: 'Pistola blaster pesante ×2', n: '' },
-    { v: 'Fucile blaster ×1', n: '' },
-    { v: 'Vibropicca ×9', n: '' },
   ] as { v: string; n: string }[],
   nota:
     '',
