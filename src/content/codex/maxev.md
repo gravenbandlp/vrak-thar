@@ -10,3 +10,6 @@ comanda, dove stanno le difese. È stato lui a parlarci di **Argar**, e ad averc
 Nala in manette.
 
 Secondo **Argar**, adesso è nella base di **Jyod**, se è ancora vivo.
+
+Era vivo. L'abbiamo portato fuori dalla base sullo speeder di **Jyod**, e quando lo speeder stava per
+esplodere l'ho preso e sono saltato giù con lui. È tornato a casa sano e salvo.

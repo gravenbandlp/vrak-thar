@@ -15,3 +15,5 @@ davanti alla base di **Jyod**, e ci ha dato una mano. Conosce le difese della zo
 i cecchini nei grattacieli in rovina, e ci ha indicato la strada dall'alto, per cunicoli e tetti.
 Con gli artigli apre una finestra quasi senza fare rumore. Di **Kal Damer** non sa niente, a parte
 che con le Bende Nere ce l'hanno tutti e due.
+
+Ha accettato di lavorare per **Jyod**, con qualche reticenza, almeno per ora.

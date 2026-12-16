@@ -31,3 +31,8 @@ tenuta da una torretta automatica, con altre squadracce e cecchini appostati nei
 rovina ai lati. Dal davanti la base è ben difesa da torrette e pattuglie, ma da sopra, passando per
 cunicoli e tetti, si entra in una zona meno sorvegliata. Jyod sta nell'officina, e quando ci siamo
 arrivati ci ha fatti entrare e ci ha sfidati, da solo.
+
+Jyod però stava con Bagron solo in apparenza: porta la benda, ma sotto ha due occhi. Vuole
+rovesciarlo e riportare la banda allo spirito di prima, e conta su chi gli è rimasto fedele. Bagron,
+dice, sa già quello che sta succedendo. Tiene prigioniero **Kal Damer**, e pare che lo torturi. Per
+arrivare sotto la sua base c'è un passaggio nelle fognature che conosce **Hilda**.

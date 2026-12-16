@@ -13,3 +13,6 @@ analizzare.
 Con le macchine è bravo: ha triangolato l'interferenza di un jammer senza strumenti veri, ha messo
 insieme una bomba con i pezzi di droidi smontati e al computer se la cava quanto Nala, che lo
 aiutava.
+
+Alla guida dello speeder scassato di **Jyod** ha schivato colpi di blaster e perfino un razzo, e ci
+ha portati oltre una rampa presidiata. Ha accettato di lavorare per Jyod, con qualche reticenza.

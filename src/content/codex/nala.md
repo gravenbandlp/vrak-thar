@@ -18,3 +18,6 @@ Bende Nere.
 Nella base di **Jyod** è scappata ai suoi carcerieri, e il trambusto ci ha liberato un corridoio
 senza che lei lo sapesse. Più avanti ci siamo ritrovati faccia a faccia, e ci siamo alleati per
 forza di cose.
+
+È uscita con noi dalla base sullo speeder di Jyod, tirando giù qualche cecchino lungo la strada, e la
+mattina dopo era ancora con noi.

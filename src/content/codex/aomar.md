@@ -11,3 +11,7 @@ lavoro che fa. Ci ha mandati a indagare sulle Bende Nere.
 
 Ci ha pagati bene per quello che abbiamo scoperto, ma quando si è parlato di tornare nel cuore del
 territorio delle Bende Nere si è fatto evasivo. Dietro la spavalderia nasconde qualcosa.
+
+Adesso so cosa: è risaputo che manda al macello chi è appena arrivato sul pianeta, per far divertire
+gli uomini di basso rango di **Bagron**. Lui non sconfina e non dà troppo fastidio, e in cambio gli
+arriva carne fresca. Non lavoro più per lui: lavoro per **Jyod**.

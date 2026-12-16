@@ -11,3 +11,7 @@ vivo. Ren pensa che possa saperne di più sulla sua faccenda.
 Due sopravvissute del massacro delle Bende Nere, **Rina** e **Miri**, dicono di averlo visto due anni
 fa: si era nascosto da loro per poco tempo. Non sembrava pazzo, solo in ansia, e molto intelligente.
 E ce l'aveva parecchio con la banda.
+
+Secondo **Jyod** adesso è prigioniero di **Bagron**, da settimane a quanto si dice, e pare che lo
+stia torturando. Ha una mente aperta, fuori dal comune, e le idee che portava in giro rischiavano di
+far crollare il dominio di Bagron.

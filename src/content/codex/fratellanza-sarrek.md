@@ -16,3 +16,7 @@ infiltrato: dietro gli abbattimenti delle navi in avvicinamento c'è la Fratella
 Il capo trandoshano ultimamente è molto paranoico e spregiudicato. Sua figlia, **Fryva**, ha
 un'idea dei trandoshani più atavica, legata a una tradizione rituale millenaria andata in gran parte
 perduta, e tra padre e figlia, ai vertici, c'è attrito.
+
+Al confine con le **Bende Nere** abbiamo incrociato due rodiani della Fratellanza in perlustrazione,
+e poco più avanti quattro trandoshani che reclamavano come loro un vecchio, una donna e un bambino,
+e volevano uccidere la soldatessa che li difendeva.
