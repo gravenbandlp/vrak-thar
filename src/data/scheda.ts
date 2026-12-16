@@ -7,14 +7,14 @@
 export const profilo = {
   nome: 'Vrak',
   cognome: 'Thar',
-  sottotitolo: 'Zabrak · Tradizione Matukai · Jedi 4',
+  sottotitolo: 'Zabrak · Tradizione Matukai · Jedi 5',
   ritratto: '/vrak-thar.jpg',
   ritrattoAlt:
     'Ritratto di Vrak Thar, guerriero Zabrak dal cranio rasato con corna e tatuaggi tribali neri sul volto',
   ritrattoAltIntero:
     'Vrak Thar a figura intera: Zabrak muscoloso in tunica di stoffa grezza incrociata sul petto, avambracci fasciati, spada laser accesa nella mano destra',
   chip: [
-    { l: 'BAB', v: '+4' },
+    { l: 'BAB', v: '+5' },
     { l: 'Velocità', v: '6 caselle' },
     { l: 'Taglia', v: 'Media' },
     { l: 'Altezza', v: '1,85 m' },
@@ -39,23 +39,23 @@ export const caratteristiche = [
 
 /* base = valore a condizione normale: il condition track lo ricalcola da solo */
 export const difese = [
-  { l: 'Riflessi', base: 17, soglia: false },
-  { l: 'Tempra', base: 19, soglia: false },
-  { l: 'Volontà', base: 17, soglia: false },
-  { l: 'Soglia danno', base: 19, soglia: true },
+  { l: 'Riflessi', base: 18, soglia: false },
+  { l: 'Tempra', base: 20, soglia: false },
+  { l: 'Volontà', base: 18, soglia: false },
+  { l: 'Soglia danno', base: 20, soglia: true },
 ];
 
 export const risorse = {
-  hpMax: 57,
+  hpMax: 66,
   fpMax: 7,
   secondWind: 16,
   hpNota:
-    'Second Wind recupera <b>16 PF</b>: un quarto dei PF totali (14) o il punteggio di Costituzione (16), il maggiore dei due — qui vince Costituzione. Azione veloce, solo se si è <b>sotto metà PF</b>, <b>1 volta al giorno</b> e mai più di una volta nello stesso incontro.',
+    'Second Wind recupera <b>16 PF</b>: un quarto dei PF totali (16) o il punteggio di Costituzione (16), il maggiore dei due — qui coincidono. Azione veloce, solo se si è <b>sotto metà PF</b>, <b>1 volta al giorno</b> e mai più di una volta nello stesso incontro.',
   fpTitolo: 'Punti Forza — 5 + metà livello',
   fpNota:
     'Spendine uno per aggiungere <b>1d6</b> a una prova, o per attivare capacità specifiche. Si ricaricano interamente ad ogni passaggio di livello: i residui vanno persi.',
   formule:
-    'RIF 10 +4 livello +0 Des +1 classe +1 specie +1 schivata<br>TEM 10 +4 livello +3 Cos +1 classe +1 specie<br>VOL 10 +4 livello +1 Sag +1 classe +1 specie',
+    'RIF 10 +5 livello +0 Des +1 classe +1 specie +1 schivata<br>TEM 10 +5 livello +3 Cos +1 classe +1 specie<br>VOL 10 +5 livello +1 Sag +1 classe +1 specie',
 };
 
 export const conditionTrack = [
@@ -75,37 +75,37 @@ export const attacchi = {
   righe: [
     {
       modo: 'Una mano',
-      colpire: 8,
-      danni: '2d8+5',
+      colpire: 9,
+      danni: '2d8+7',
       note: 'Mano libera per Move Light Object o per una presa',
     },
     {
       modo: 'Due mani',
-      colpire: 8,
-      danni: '2d8+8',
+      colpire: 9,
+      danni: '2d8+10',
       note: 'Bonus di Forza raddoppiato — il tuo default',
     },
     {
-      modo: 'Due mani + Power Attack (−4)',
+      modo: 'Due mani + Power Attack (−5)',
       colpire: 4,
-      danni: '2d8+16',
+      danni: '2d8+20',
       note: 'A due mani il malus si converte in danno raddoppiato',
     },
     {
       modo: 'Due mani + Battle Strike (CD 15)',
-      colpire: 9,
-      danni: '2d8+1d6+8',
+      colpire: 10,
+      danni: '2d8+1d6+10',
       note: 'Azione veloce prima dell\'attacco',
     },
     {
       modo: 'Senz\'armi',
-      colpire: 7,
+      colpire: 8,
       danni: '1d6+5',
-      note: 'Martial Arts I porta il dado da 1d4 a 1d6; niente Weapon Focus',
+      note: 'Martial Arts I porta il dado da 1d4 a 1d6; niente Weapon Focus né Specialization',
     },
   ],
   nota:
-    '<span class="lbl">Danno in mischia</span> dado dell\'arma + metà livello eroico (+2) + mod. Forza, raddoppiato impugnando a due mani.<br><span class="lbl">Turno tipo</span> Battle Strike come azione veloce, poi attacco a due mani con Power Attack calibrato sul bersaglio.',
+    '<span class="lbl">Danno in mischia</span> dado dell\'arma + metà livello eroico (+2) + mod. Forza, raddoppiato impugnando a due mani, + 2 di Weapon Specialization con la spada laser.<br><span class="lbl">Turno tipo</span> Battle Strike come azione veloce, poi attacco a due mani con Power Attack calibrato sul bersaglio.',
 };
 
 export const attitudini = {
@@ -156,6 +156,11 @@ export const talenti = [
     t: 'Martial Arts I',
     m: 'Liv. 4 · talento bonus Jedi',
     p: '+1 di schivata alla Difesa Riflessi, già incluso nei valori qui sopra: lo perdi quando sei colto alla sprovvista. Il danno senz\'armi sale di un passo, da 1d4 a <b>1d6</b>.',
+  },
+  {
+    t: 'Weapon Specialization (spade laser)',
+    m: 'Liv. 5 · talento Jedi',
+    p: '+2 ai danni con la spada laser, già incluso nella tabella attacchi. Il bonus non raddoppia impugnando a due mani.',
   },
 ];
 
@@ -219,26 +224,26 @@ export const inventario = {
     '',
 };
 
-/* Punti esperienza: soglie standard di Saga Edition — 1.000 / 3.000 / 6.000 / 10.000 */
+/* Punti esperienza: soglie standard di Saga Edition — 1.000 / 3.000 / 6.000 / 10.000 / 15.000 */
 export const esperienza = {
-  livelloAttuale: 4,
-  livelloProssimo: 5,
-  attuali: 9999,
-  soglia: 10000,
+  livelloAttuale: 5,
+  livelloProssimo: 6,
+  attuali: 10000,
+  soglia: 15000,
   nota:
     '',
 };
 
 export const progressione = [
   {
-    t: 'Talento Jedi',
-    m: 'Liv. 5',
-    p: 'Dall\'albero Lightsaber Combat: <b>Weapon Specialization (spade laser)</b>, +2 ai danni, che richiede Weapon Focus (già preso), oppure <b>Lightsaber Defense</b>, +1 di deviazione ai Riflessi con la spada accesa, prendibile fino a tre volte. Il BAB sale a +5.',
-  },
-  {
     t: 'Talento generale + talento bonus Jedi',
     m: 'Liv. 6',
     p: 'Per il generale, <b>Skill Training</b> su Percezione resta il candidato naturale: varrebbe +9, con ottima sinergia con Heightened Awareness. Per il bonus Jedi, <b>Martial Arts II</b> per proseguire sulla strada Matukai, oppure <b>Rapid Strike</b> (−2 al colpire per +1 dado di danno).',
+  },
+  {
+    t: 'Talento Jedi',
+    m: 'Liv. 7',
+    p: 'Dall\'albero Lightsaber Combat: <b>Lightsaber Defense</b>, +1 di deviazione ai Riflessi con la spada accesa, prendibile fino a tre volte.',
   },
   {
     t: 'Abilità Focalizzata — rimandare',
