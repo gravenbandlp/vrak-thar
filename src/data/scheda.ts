@@ -203,7 +203,7 @@ export const abilita = {
 
 export const inventario = {
   voci: [
-    { v: 'Crediti', n: '8.390' },
+    { v: 'Crediti', n: '7.940' },
     { v: 'Spada laser', n: 'assemblata da lui, non sintonizzata' },
     { v: 'Nessuna armatura', n: 'dottrina Matukai' },
     { v: 'Utility belt', n: '500 cr' },
@@ -213,6 +213,8 @@ export const inventario = {
     { v: 'Camouflage poncho', n: '125 cr' },
     { v: 'Maschera respiratoria + 4 filtri', n: '300 cr' },
     { v: 'Aquata breather', n: '350 cr' },
+    { v: 'Comlink a lungo raggio', n: '' },
+    { v: 'Datapad (base)', n: '' },
   ],
   loot: [
   ] as { v: string; n: string }[],
