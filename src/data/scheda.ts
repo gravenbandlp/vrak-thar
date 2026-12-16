@@ -203,18 +203,18 @@ export const abilita = {
 
 export const inventario = {
   voci: [
-    { v: 'Crediti', n: '7.940' },
+    { v: 'Crediti', n: '7.740' },
     { v: 'Spada laser', n: 'assemblata da lui, non sintonizzata' },
     { v: 'Nessuna armatura', n: 'dottrina Matukai' },
     { v: 'Utility belt', n: '500 cr' },
-    { v: 'Medpac ×2', n: '200 cr — 100 cad.' },
+    { v: 'Medpac ×4', n: '400 cr — 100 cad.' },
     { v: 'Medical kit', n: '600 cr' },
     { v: 'Mantello ognitempo', n: '100 cr' },
     { v: 'Camouflage poncho', n: '125 cr' },
     { v: 'Maschera respiratoria + 4 filtri', n: '300 cr' },
     { v: 'Aquata breather', n: '350 cr' },
-    { v: 'Comlink a lungo raggio', n: '' },
-    { v: 'Datapad (base)', n: '' },
+    { v: 'Comlink a lungo raggio', n: '250 cr' },
+    { v: 'Datapad (base)', n: '200 cr' },
   ],
   loot: [
   ] as { v: string; n: string }[],
