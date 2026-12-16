@@ -227,7 +227,7 @@ export const inventario = {
 export const esperienza = {
   livelloAttuale: 5,
   livelloProssimo: 6,
-  attuali: 10000,
+  attuali: 11500,
   soglia: 15000,
   nota:
     '',
