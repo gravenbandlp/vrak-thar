@@ -256,7 +256,7 @@ export const progressione = [
    Il browser salva da solo ogni modifica fatta sulla pagina; se cambi questi
    valori, al caricamento successivo prevalgono sul salvataggio locale. */
 export const statoIniziale = {
-  hp: 29,
-  condizione: 1, // penalità del condition track: 0, 1, 2, 5, 10 oppure 99 (KO)
-  secondWindUsato: true,
+  hp: 66,
+  condizione: 0, // penalità del condition track: 0, 1, 2, 5, 10 oppure 99 (KO)
+  secondWindUsato: false,
 };
