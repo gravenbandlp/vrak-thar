@@ -217,6 +217,7 @@ export const inventario = {
     { v: 'Datapad (base)', n: '200 cr' },
   ],
   loot: [
+    { v: 'Carabina blaster ×2', n: '' },
   ] as { v: string; n: string }[],
   nota:
     '',
