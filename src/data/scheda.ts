@@ -207,7 +207,7 @@ export const inventario = {
     { v: 'Spada laser', n: 'assemblata da lui, non sintonizzata' },
     { v: 'Nessuna armatura', n: 'dottrina Matukai' },
     { v: 'Utility belt', n: '500 cr' },
-    { v: 'Medpac ×3', n: '300 cr — 100 cad.' },
+    { v: 'Medpac ×2', n: '200 cr — 100 cad.' },
     { v: 'Medical kit', n: '600 cr' },
     { v: 'Mantello ognitempo', n: '100 cr' },
     { v: 'Camouflage poncho', n: '125 cr' },
